@@ -1,0 +1,16 @@
+# Warehouse layout — loaded for every run.
+# GRID <width> <height>
+# BLOCKED <x,y> ...          cells the robot cannot enter
+# BIN <x,y> <SKU>            a shelf bin holding one SKU
+# PICK <SKU> ...             the order: SKUs to collect this shift
+
+GRID 6 6
+
+BLOCKED 1,1 1,2 3,3 4,1
+
+BIN 0,3 DGFAB360
+BIN 2,4 DGFAB527
+BIN 4,4 DGFAB109
+BIN 5,5 DGFAB648
+
+PICK DGFAB360 DGFAB527 DGFAB648

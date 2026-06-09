@@ -1,0 +1,4 @@
+START 0 0 N
+L M R M M M P
+R M M M L M P
+M R M M M P
